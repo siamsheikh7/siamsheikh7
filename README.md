@@ -7,7 +7,7 @@
 - 😁 How to reach me: Google 'Siam Sheikh'
 - ⚡ Fun fact: I hate Code😎😎
 
-<img align="right" width="480" height="270" alt="image" src="https://github.com/user-attachments/assets/34bbc4a5-3417-427b-82ad-7837a95deee0" />
+<img width="220" height="248" alt="image" src="https://github.com/user-attachments/assets/338457f0-2ab1-4041-ac56-1bdf6d7288df" />
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/siam-sheikh-b04a862b9/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:siamahmed363674@gmail.com) 
