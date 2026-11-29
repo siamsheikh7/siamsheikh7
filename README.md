@@ -1,202 +1,209 @@
-<!-- ===================================================== -->
-<!--                  SIAM SHEIKH                         -->
-<!--              GITHUB PROFILE README                  -->
-<!-- ===================================================== -->
+<!--
+  SIAM SHEIKH | PREMIUM GITHUB PROFILE
+  Theme: 3D AI Developer | Cinematic | Neon Blue & Purple
+-->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:06B6D4&height=220&section=header&text=Siam%20Sheikh&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full-Stack%20Web%20Developer&descAlignY=58&descSize=17" width="100%" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:020617,35:172554,70:1D4ED8,100:7C3AED&text=SIAM%20SHEIKH&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%7C%20FULL-STACK%20WEB%20DEVELOPER&descSize=15&descAlignY=59&animation=fadeIn" />
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Hi+There!+%F0%9F%91%8B+I'm+Siam+Sheikh;Software+Engineer+%F0%9F%92%BB;Full-Stack+Web+Developer+%F0%9F%9A%80;Building+Modern+%26+Scalable+Web+Experiences;Turning+Ideas+Into+Digital+Products" alt="Typing SVG" />
+<a href="https://readme-typing-svg.demolab.com">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=800&lines=Building+the+Future+with+Code+%F0%9F%9A%80;Full-Stack+Web+Developer+%F0%9F%92%BB;Creating+Modern+Digital+Experiences+%E2%9C%A8;Exploring+AI+%26+Intelligent+Applications+%F0%9F%A4%96;Turning+Creative+Ideas+into+Reality" alt="Typing Animation" />
 </a>
 
 <br/>
 
-<a href="https://github.com/siamsheikh7">
-  <img src="https://komarev.com/ghpvc/?username=siamsheikh7&label=Profile%20Views&color=2563eb&style=for-the-badge" alt="Profile Views" />
-</a>
-<a href="https://github.com/siamsheikh7?tab=followers">
-  <img src="https://img.shields.io/github/followers/siamsheikh7?label=Followers&style=for-the-badge&color=06b6d4" alt="GitHub Followers" />
-</a>
+<img src="https://komarev.com/ghpvc/?username=siamsheikh7&style=for-the-badge&color=2563EB&label=PROFILE+VIEWS" />
+<img src="https://img.shields.io/github/followers/siamsheikh7?style=for-the-badge&color=7C3AED&label=FOLLOWERS" />
+<img src="https://img.shields.io/github/stars/siamsheikh7?style=for-the-badge&color=0EA5E9&label=TOTAL+STARS" />
+
+<br/><br/>
+
+**「 Code Beyond Limits. Build Beyond Imagination. 」**
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## ◈ 01 — WHO AM I?
 
-Hello! I'm **Siam Sheikh**, a Software Engineer and Professional Web Developer passionate about building modern, responsive, and user-friendly digital experiences.
+<img align="right" width="36%" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Developer coding animation"/>
 
-I enjoy transforming creative ideas into functional web applications using modern technologies. My focus is on writing clean code, building reusable components, creating beautiful interfaces, and developing scalable web solutions.
+Hey! I'm **Siam Sheikh** — a Software Engineer and Full-Stack Web Developer passionate about creating powerful, elegant, and meaningful digital experiences.
 
-With around **5 years of web development experience**, I have worked with different web technologies and platforms to build websites and digital products.
+With around **5 years of web development experience**, I enjoy transforming ideas into polished web applications through modern technologies, creative problem-solving, and thoughtful UI/UX design.
 
-- 🚀 Passionate about modern web development and software engineering.
-- 💻 Experienced in frontend and backend web technologies.
-- 🎨 Focused on premium UI/UX and responsive web design.
-- ⚡ Interested in AI-powered applications and intelligent solutions.
-- 🧠 Always learning new technologies and improving my skills.
-- 🤝 Open to collaboration, innovative projects, and opportunities.
+I believe great software should not only work flawlessly but also look exceptional.
 
-**My philosophy:** Build with creativity, develop with purpose, and never stop learning.
+- 💻 Software Engineer & Web Developer
+- 🚀 Building modern frontend and full-stack applications
+- 🎨 Passionate about premium UI/UX and creative interfaces
+- ⚡ Exploring AI agents and intelligent applications
+- 🧩 Focused on clean, reusable, maintainable code
+- 🌍 Based in Bangladesh
+- 🤝 Open to collaboration and exciting opportunities
+
+<br clear="right"/>
 
 ---
 
-## 🎬 Coding in Motion
+## ◈ 02 — MY TECHNOLOGY UNIVERSE
 
 <div align="center">
 
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="75%" alt="Developer coding animation" />
+### FRONTEND DEVELOPMENT
 
-### `Code. Create. Innovate. Repeat.`
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap&theme=dark" />
 
-*Turning ideas into meaningful digital experiences.*
+### BACKEND DEVELOPMENT
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase,python,fastapi&theme=dark" />
+
+### TOOLS & PLATFORMS
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm,vercel,wordpress&theme=dark" />
 
 </div>
 
----
+### Core Expertise
 
-## 🛠️ Tech Stack & Skills
-
-Technologies and tools I use to design, develop, and build modern web applications.
-
-### Frontend Development
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap" />
-</p>
-
-### Backend Development
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase" />
-</p>
-
-### CMS & E-Commerce
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=wordpress" />
-  <img src="https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white" />
-</p>
-
-### Tools & Development Environment
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm,vercel" />
-</p>
-
-### Core Skills
-
-- Responsive Web Design
-- Frontend Architecture
-- Component-Based Development
-- REST API Integration
-- State Management
-- UI/UX Implementation
-- E-Commerce Development
-- Website Optimization
-- Version Control with Git & GitHub
+| Area | Skills |
+|---|---|
+| Frontend | React.js, Next.js, JavaScript, TypeScript |
+| Styling | HTML5, CSS3, Tailwind CSS, Bootstrap |
+| Backend | Node.js, Express.js, REST APIs |
+| Database | MongoDB, Firebase |
+| CMS & E-Commerce | WordPress, Shopify |
+| AI & ML | Python, FastAPI, RAG, Machine Learning |
+| Tools | Git, GitHub, VS Code, Postman |
 
 ---
 
-## 🚀 Featured Projects
+## ◈ 03 — FEATURED PROJECTS
 
-Here are some of the projects I have worked on or am developing.
+<div align="center">
 
-### 🛍️ AURELIA — Premium Shopping Store
+### ✦ Building Ideas Into Digital Products ✦
 
-A modern premium e-commerce platform focused on elegant design, product discovery, and a seamless shopping experience.
+</div>
 
-**Technologies:** Next.js, React, TypeScript, Tailwind CSS
+### 01. AURELIA — Premium Shopping Store
 
-[View Repository](https://github.com/siamsheikh7/Aurelia-premium-shopping-store)
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:06B6D4,100:7C3AED" />
 
-### 🧠 CKD AI Agent
+A modern premium e-commerce experience designed around elegant interfaces, product discovery, and smooth shopping interactions.
+
+**Technology:** Next.js · React · TypeScript · Tailwind CSS
+
+[<img src="https://img.shields.io/badge/VIEW%20PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white"/>](https://github.com/siamsheikh7/Aurelia-premium-shopping-store)
+
+### 02. CKD AI AGENT
 
 An AI-powered Chronic Kidney Disease research and decision-support project combining machine learning, knowledge retrieval, and an interactive web interface.
 
-**Technologies:** Python, FastAPI, Machine Learning, RAG, Ollama, React
+**Technology:** Python · FastAPI · Machine Learning · RAG · Ollama · React
 
-### 📰 AI-NewsPortal
+### 03. AI-NEWSPORTAL
 
-An AI-focused news platform project designed around modern editorial presentation and web technologies.
+An AI-focused news platform project with a modern editorial presentation and web-based user experience.
 
-**Technologies:** HTML, CSS, JavaScript, Firebase
+**Technology:** HTML · CSS · JavaScript · Firebase
 
-### 🤖 AI-Powered Applications
+### 04. AI-POWERED APPLICATIONS
 
-Exploring AI agents, cloud AI models, intelligent automation, and AI-powered web experiences.
+Exploring intelligent AI applications, cloud-based models, agent workflows, and AI-powered automation.
 
-*More projects and experiments are coming soon.*
+**Focus:** AI Agents · LLMs · Intelligent Automation · Web Integration
 
 ---
 
-## 📊 GitHub Statistics
+## ◈ 04 — GITHUB PERFORMANCE
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=siamsheikh7&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="Siam Sheikh GitHub Stats" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=siamsheikh7&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=siamsheikh7&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=siamsheikh7&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=siamsheikh7&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+<img width="75%" src="https://streak-stats.demolab.com?user=siamsheikh7&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=7C3AED&currStreakLabel=38BDF8" />
 
 </div>
 
 ---
 
-## 📈 Contribution Activity
+## ◈ 05 — CONTRIBUTION MATRIX
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=siamsheikh7&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Activity Graph" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=siamsheikh7&bg_color=0D1117&color=38BDF8&line=7C3AED&point=FFFFFF&area=true&hide_border=true&custom_title=SIAM%20SHEIKH%20%E2%80%94%20CODING%20ACTIVITY" />
 
 </div>
 
 ---
 
-## 🐍 Contribution Snake
+## ◈ 06 — 3D CONTRIBUTION SNAKE
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/siamsheikh7/siamsheikh7/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake Animation" width="100%" />
+<img width="100%" src="https://raw.githubusercontent.com/siamsheikh7/siamsheikh7/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution snake" />
+
+</div>
+
+*The contribution animation appears after the GitHub Actions workflow successfully generates the SVG in the `output` branch.*
+
+---
+
+## ◈ 07 — CURRENTLY EXPLORING
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/AI%20AGENTS-Exploring-2563EB?style=for-the-badge" />
+<img src="https://img.shields.io/badge/FULL%20STACK-Building-7C3AED?style=for-the-badge" />
+<img src="https://img.shields.io/badge/CREATIVE%20UI-Designing-06B6D4?style=for-the-badge" />
+
+</div>
+
+- 🚀 Advanced Next.js and full-stack architecture
+- 🤖 AI agents and LLM-powered applications
+- 🎨 Modern motion design and premium interfaces
+- ⚙️ Scalable backend systems and API integration
+- 🔍 Performance, accessibility, and clean code
+
+---
+
+## ◈ 08 — BEYOND THE CODE
+
+<div align="center">
+
+<img width="80%" src="https://capsule-render.vercel.app/api?type=rect&height=110&color=0:020617,50:172554,100:4C1D95&text=THINK%20%E2%80%A2%20CREATE%20%E2%80%A2%20INNOVATE&fontSize=25&fontColor=FFFFFF&fontAlignY=50" />
+
+**I don't just write code. I create digital experiences.**
 
 </div>
 
 ---
 
-## 🎯 Current Focus
-
-- Building modern full-stack web applications.
-- Developing premium e-commerce experiences.
-- Exploring AI agents and AI-powered products.
-- Improving software architecture and code quality.
-- Learning and experimenting with emerging technologies.
-
----
-
-## 🤝 Let's Connect
-
-I'm always interested in connecting with developers, collaborating on interesting projects, and discussing technology.
+## ◈ 09 — LET'S CONNECT
 
 <div align="center">
 
 <a href="https://github.com/siamsheikh7">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
+
 <a href="https://www.linkedin.com/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
+
 <a href="https://www.facebook.com/">
-  <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
+<img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
 </a>
 
 <br/><br/>
 
-**Open to:** Freelance Projects • Collaboration • Web Development Opportunities
+**Open to:** Freelance Projects · Collaboration · Web Development Opportunities
 
 </div>
 
@@ -204,12 +211,9 @@ I'm always interested in connecting with developers, collaborating on interestin
 
 <div align="center">
 
-### 💙 Thanks for visiting my profile!
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=160&section=footer&color=0:7C3AED,45:1D4ED8,100:020617&text=THANKS%20FOR%20VISITING&fontSize=25&fontColor=FFFFFF&fontAlignY=65&animation=fadeIn" />
 
-*If you like my work, consider giving my repositories a ⭐.*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:2563EB,100:0F172A&height=120&section=footer" width="100%" />
-
-**© Siam Sheikh | Built with passion and code.**
+**SIAM SHEIKH**  
+*Crafted with creativity, passion & code.*
 
 </div>
