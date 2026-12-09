@@ -1,219 +1,132 @@
-<!--
-  SIAM SHEIKH | PREMIUM GITHUB PROFILE
-  Theme: 3D AI Developer | Cinematic | Neon Blue & Purple
--->
+# 👋 Hey, I'm Siam Sheikh
 
-<div align="center">
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=A52D50&center=true&vCenter=true&width=800&lines=Full+Stack+Software+Engineer;Professional+Web+Developer;React.js+%7C+Next.js+%7C+Node.js;Building+Digital+Experiences](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=24\&duration=3000\&pause=1000\&color=A52D50\&center=true\&vCenter=true\&width=800\&lines=Full+Stack+Software+Engineer;Professional+Web+Developer;React.js+%7C+Next.js+%7C+Node.js;Building+Digital+Experiences)" alt="Typing SVG" />
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:020617,35:172554,70:1D4ED8,100:7C3AED&text=SIAM%20SHEIKH&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%7C%20FULL-STACK%20WEB%20DEVELOPER&descSize=15&descAlignY=59&animation=fadeIn" />
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0\:A52D50,50:351525,100:111827&height=220&section=header&text=SIAM%20SHEIKH&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full%20Stack%20Developer&descAlignY=58&descSize=18&animation=twinkling](https://capsule-render.vercel.app/api?type=waving\&color=0\:A52D50,50:351525,100:111827\&height=220\&section=header\&text=SIAM%20SHEIKH\&fontSize=55\&fontColor=FFFFFF\&fontAlignY=38\&desc=Software%20Engineer%20%7C%20Full%20Stack%20Developer\&descAlignY=58\&descSize=18\&animation=twinkling)" width="100%" />
+\</p>
 
-<a href="https://readme-typing-svg.demolab.com">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=800&lines=Building+the+Future+with+Code+%F0%9F%9A%80;Full-Stack+Web+Developer+%F0%9F%92%BB;Creating+Modern+Digital+Experiences+%E2%9C%A8;Exploring+AI+%26+Intelligent+Applications+%F0%9F%A4%96;Turning+Creative+Ideas+into+Reality" alt="Typing Animation" />
-</a>
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=siamsheikh7&style=for-the-badge&color=2563EB&label=PROFILE+VIEWS" />
-<img src="https://img.shields.io/github/followers/siamsheikh7?style=for-the-badge&color=7C3AED&label=FOLLOWERS" />
-<img src="https://img.shields.io/github/stars/siamsheikh7?style=for-the-badge&color=0EA5E9&label=TOTAL+STARS" />
-
-<br/><br/>
-
-**「 Code Beyond Limits. Build Beyond Imagination. 」**
-
-</div>
+\<p align="center">
+&#x20; \<a href="[https://github.com/siamsheikh7](https://github.com/siamsheikh7)">
+&#x20;   \<img src="[https://komarev.com/ghpvc/?username=siamsheikh7&label=PROFILE%20VIEWS&color=A52D50&style=for-the-badge](https://komarev.com/ghpvc/?username=siamsheikh7\&label=PROFILE%20VIEWS\&color=A52D50\&style=for-the-badge)" alt="Profile Views" />
+&#x20; \</a>
+&#x20; \<img src="[https://img.shields.io/github/followers/siamsheikh7?label=Followers&style=for-the-badge&color=A52D50](https://img.shields.io/github/followers/siamsheikh7?label=Followers\&style=for-the-badge\&color=A52D50)" />
+&#x20; \<img src="[https://img.shields.io/github/stars/siamsheikh7?label=Stars&style=for-the-badge&color=A52D50](https://img.shields.io/github/stars/siamsheikh7?label=Stars\&style=for-the-badge\&color=A52D50)" />
+\</p>
 
 ---
 
-## ◈ 01 — WHO AM I?
+## 🧑‍💻 About Me
 
-<img align="right" width="36%" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Developer coding animation"/>
+\<img align="right" alt="Coding Animation" width="280" src="[https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)" />
 
-Hey! I'm **Siam Sheikh** — a Software Engineer and Full-Stack Web Developer passionate about creating powerful, elegant, and meaningful digital experiences.
+I'm **Siam Sheikh**, a passionate Software Engineer and Full-Stack Web Developer with 5+ years of experience building modern, responsive, and scalable web applications.
 
-With around **5 years of web development experience**, I enjoy transforming ideas into polished web applications through modern technologies, creative problem-solving, and thoughtful UI/UX design.
+I love transforming creative ideas into powerful digital experiences using modern technologies.
 
-I believe great software should not only work flawlessly but also look exceptional.
+- 💻 Professional Web Developer
+- 🚀 5+ Years of Development Experience
+- ⚛️ React.js & Next.js Specialist
+- 🛠️ Node.js Backend Development
+- 🍃 MongoDB Database Management
+- 🎨 Creative UI/UX & Responsive Design
+- 🌱 Always learning and exploring new technologies
+- 🎯 Focused on building real-world applications
 
-- 💻 Software Engineer & Web Developer
-- 🚀 Building modern frontend and full-stack applications
-- 🎨 Passionate about premium UI/UX and creative interfaces
-- ⚡ Exploring AI agents and intelligent applications
-- 🧩 Focused on clean, reusable, maintainable code
-- 🌍 Based in Bangladesh
-- 🤝 Open to collaboration and exciting opportunities
-
-<br clear="right"/>
-
----
-
-## ◈ 02 — MY TECHNOLOGY UNIVERSE
-
-<div align="center">
-
-### FRONTEND DEVELOPMENT
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap&theme=dark" />
-
-### BACKEND DEVELOPMENT
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase,python,fastapi&theme=dark" />
-
-### TOOLS & PLATFORMS
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm,vercel,wordpress&theme=dark" />
-
-</div>
-
-### Core Expertise
-
-| Area | Skills |
-|---|---|
-| Frontend | React.js, Next.js, JavaScript, TypeScript |
-| Styling | HTML5, CSS3, Tailwind CSS, Bootstrap |
-| Backend | Node.js, Express.js, REST APIs |
-| Database | MongoDB, Firebase |
-| CMS & E-Commerce | WordPress, Shopify |
-| AI & ML | Python, FastAPI, RAG, Machine Learning |
-| Tools | Git, GitHub, VS Code, Postman |
+\<br clear="right"/>
 
 ---
 
-## ◈ 03 — FEATURED PROJECTS
+## ⚡ My Tech Universe
 
-<div align="center">
+### 🎨 Frontend Development
 
-### ✦ Building Ideas Into Digital Products ✦
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap&theme=dark](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap\&theme=dark)" />
+\</p>
 
-</div>
+### ⚙️ Backend Development
 
-### 01. AURELIA — Premium Shopping Store
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,mysql,firebase&theme=dark](https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,mysql,firebase\&theme=dark)" />
+\</p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:06B6D4,100:7C3AED" />
+### 🛠️ Tools & Technologies
 
-A modern premium e-commerce experience designed around elegant interfaces, product discovery, and smooth shopping interactions.
-
-**Technology:** Next.js · React · TypeScript · Tailwind CSS
-
-[<img src="https://img.shields.io/badge/VIEW%20PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white"/>](https://github.com/siamsheikh7/Aurelia-premium-shopping-store)
-
-### 02. CKD AI AGENT
-
-An AI-powered Chronic Kidney Disease research and decision-support project combining machine learning, knowledge retrieval, and an interactive web interface.
-
-**Technology:** Python · FastAPI · Machine Learning · RAG · Ollama · React
-
-### 03. AI-NEWSPORTAL
-
-An AI-focused news platform project with a modern editorial presentation and web-based user experience.
-
-**Technology:** HTML · CSS · JavaScript · Firebase
-
-### 04. AI-POWERED APPLICATIONS
-
-Exploring intelligent AI applications, cloud-based models, agent workflows, and AI-powered automation.
-
-**Focus:** AI Agents · LLMs · Intelligent Automation · Web Integration
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,figma,postman,npm,vercel,docker&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,figma,postman,npm,vercel,docker\&theme=dark)" />
+\</p>
 
 ---
 
-## ◈ 04 — GITHUB PERFORMANCE
+## 📊 GitHub Analytics
 
-<div align="center">
+\<p align="center">
+&#x20; \<img height="180" src="[https://github-readme-stats.vercel.app/api?username=siamsheikh7&show_icons=true&theme=dark&bg_color=0D1117&title_color=D49AAA&icon_color=A52D50&text_color=F5F5F5&border_color=351525&hide_border=false&rank_icon=github](https://github-readme-stats.vercel.app/api?username=siamsheikh7\&show_icons=true\&theme=dark\&bg_color=0D1117\&title_color=D49AAA\&icon_color=A52D50\&text_color=F5F5F5\&border_color=351525\&hide_border=false\&rank_icon=github)" />
+&#x20; \<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=siamsheikh7&layout=compact&theme=dark&bg_color=0D1117&title_color=D49AAA&text_color=F5F5F5&border_color=351525](https://github-readme-stats.vercel.app/api/top-langs/?username=siamsheikh7\&layout=compact\&theme=dark\&bg_color=0D1117\&title_color=D49AAA\&text_color=F5F5F5\&border_color=351525)" />
+\</p>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=siamsheikh7&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=siamsheikh7&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-
-<br/><br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=siamsheikh7&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=7C3AED&currStreakLabel=38BDF8" />
-
-</div>
+\<p align="center">
+&#x20; \<img width="75%" src="[https://streak-stats.demolab.com?user=siamsheikh7&theme=dark&background=0D1117&ring=A52D50&fire=D49AAA&currStreakLabel=D49AAA&sideLabels=F5F5F5&border=351525](https://streak-stats.demolab.com?user=siamsheikh7\&theme=dark\&background=0D1117\&ring=A52D50\&fire=D49AAA\&currStreakLabel=D49AAA\&sideLabels=F5F5F5\&border=351525)" />
+\</p>
 
 ---
 
-## ◈ 05 — CONTRIBUTION MATRIX
+## 🐍 My Contribution Journey
 
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=siamsheikh7&bg_color=0D1117&color=38BDF8&line=7C3AED&point=FFFFFF&area=true&hide_border=true&custom_title=SIAM%20SHEIKH%20%E2%80%94%20CODING%20ACTIVITY" />
-
-</div>
+\<p align="center">
+&#x20; \<img src="[https://raw.githubusercontent.com/siamsheikh7/siamsheikh7/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/siamsheikh7/siamsheikh7/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="GitHub Contribution Snake Animation" />
+\</p>
 
 ---
 
-## ◈ 06 — 3D CONTRIBUTION SNAKE
+## 🚀 Featured Projects
 
-<div align="center">
+\<p align="center">
+&#x20; \<a href="[https://github.com/siamsheikh7?tab=repositories](https://github.com/siamsheikh7?tab=repositories)">
+&#x20;   \<img src="[https://img.shields.io/badge/Explore_My_Repositories-A52D50?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore_My_Repositories-A52D50?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \</a>
+\</p>
 
-<img width="100%" src="https://raw.githubusercontent.com/siamsheikh7/siamsheikh7/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution snake" />
+| Project        | Description                       | Technologies             |
+| -------------- | --------------------------------- | ------------------------ |
+| Siam Port      | Personal developer portfolio      | Next.js, React, Three.js |
+| CKD AI Agent   | AI-powered kidney disease project | Python, FastAPI, ML      |
+| AI News Portal | AI-powered news platform          | Next.js, AI              |
+| AI Marketplace | AI tools marketplace              | React, Node.js, MongoDB  |
 
-</div>
-
-*The contribution animation appears after the GitHub Actions workflow successfully generates the SVG in the `output` branch.*
-
----
-
-## ◈ 07 — CURRENTLY EXPLORING
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/AI%20AGENTS-Exploring-2563EB?style=for-the-badge" />
-<img src="https://img.shields.io/badge/FULL%20STACK-Building-7C3AED?style=for-the-badge" />
-<img src="https://img.shields.io/badge/CREATIVE%20UI-Designing-06B6D4?style=for-the-badge" />
-
-</div>
-
-- 🚀 Advanced Next.js and full-stack architecture
-- 🤖 AI agents and LLM-powered applications
-- 🎨 Modern motion design and premium interfaces
-- ⚙️ Scalable backend systems and API integration
-- 🔍 Performance, accessibility, and clean code
+*Explore my repositories for more projects and experiments.*
 
 ---
 
-## ◈ 08 — BEYOND THE CODE
+## 📈 Contribution Activity
 
-<div align="center">
-
-<img width="80%" src="https://capsule-render.vercel.app/api?type=rect&height=110&color=0:020617,50:172554,100:4C1D95&text=THINK%20%E2%80%A2%20CREATE%20%E2%80%A2%20INNOVATE&fontSize=25&fontColor=FFFFFF&fontAlignY=50" />
-
-**I don't just write code. I create digital experiences.**
-
-</div>
+\<p align="center">
+&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=siamsheikh7&bg_color=0D1117&color=D49AAA&line=A52D50&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=siamsheikh7\&bg_color=0D1117\&color=D49AAA\&line=A52D50\&point=FFFFFF\&area=true\&hide_border=true)" width="100%" />
+\</p>
 
 ---
 
-## ◈ 09 — LET'S CONNECT
+## 🎯 What I'm Currently Working On
 
-<div align="center">
-
-<a href="https://github.com/siamsheikh7">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-<a href="https://www.facebook.com/">
-<img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
-</a>
-
-<br/><br/>
-
-**Open to:** Freelance Projects · Collaboration · Web Development Opportunities
-
-</div>
+- 🚀 Building my next-generation personal portfolio.
+- ⚛️ Exploring advanced React and Next.js architectures.
+- 🧠 Developing AI-powered applications.
+- 🔧 Improving backend architecture and database design.
+- 🌐 Creating innovative digital products.
 
 ---
 
-<div align="center">
+## 🤝 Let's Connect
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=160&section=footer&color=0:7C3AED,45:1D4ED8,100:020617&text=THANKS%20FOR%20VISITING&fontSize=25&fontColor=FFFFFF&fontAlignY=65&animation=fadeIn" />
+\<p align="center">   \<a href="[https://github.com/siamsheikh7](https://github.com/siamsheikh7)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/](https://www.linkedin.com/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://www.upwork.com/](https://www.upwork.com/)">     \<img src="[https://img.shields.io/badge/Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=white](https://img.shields.io/badge/Upwork-14A800?style=for-the-badge\&logo=upwork\&logoColor=white)" />   \</a> \</p>
 
-**SIAM SHEIKH**  
-*Crafted with creativity, passion & code.*
+\<p align="center">   \<b>💬 Let's build something extraordinary together!\</b> \</p>
 
-</div>
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:351525,100\:A52D50&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:111827,50:351525,100\:A52D50\&height=120\&section=footer)" width="100%" />
+\</p>
+
+\<p align="center">
+&#x20; \<i>Designed & Developed with ❤️ by Siam Sheikh\</i>
+\</p>
