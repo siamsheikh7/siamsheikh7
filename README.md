@@ -1,240 +1,195 @@
-# ⚡ SIAM SHEIKH | FULL-STACK SOFTWARE ENGINEER
+ <!-- PROFILE README — SIAM SHEIKH -->
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:090014,25:351044,55:A52D50,80:5B21B6,100:090014&text=SIAM%20SHEIKH&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=FULL%20STACK%20SOFTWARE%20ENGINEER&descSize=19&descAlignY=58&animation=twinkling&stroke=A52D50&strokeWidth=1" width="100%" alt="Animated Siam Sheikh Header"/>
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2500&pause=800&color=D49AAA&center=true&vCenter=true&width=850&lines=Hey%2C+I'm+Siam+Sheikh+%F0%9F%91%8B;Full-Stack+Software+Engineer;React.js+%7C+Next.js+%7C+Node.js;MongoDB+%7C+TypeScript+%7C+Express.js;Turning+Ideas+Into+Digital+Experiences" alt="Animated Typing Introduction"/>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:A52D50,50:351525,100:0D1117&text=SIAM%20SHEIKH&fontSize=55&fontColor=F5F5F5&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%7C%20FULL-STACK%20DEVELOPER&descAlignY=58&descSize=15&animation=fadeIn" width="100%" />
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=siamsheikh7&style=for-the-badge&color=A52D50&label=PROFILE+VISITORS" alt="Profile Visitors"/>
-  <img src="https://img.shields.io/github/followers/siamsheikh7?style=for-the-badge&color=8B5CF6&label=FOLLOWERS" alt="GitHub Followers"/>
-  <img src="https://img.shields.io/github/stars/siamsheikh7?style=for-the-badge&color=A52D50&label=TOTAL+STARS" alt="GitHub Stars"/>
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=D49AAA&center=true&vCenter=true&width=650&lines=Building+Modern+Web+Experiences;React.js+%7C+Next.js+%7C+Node.js;Turning+Ideas+Into+Digital+Products;Always+Learning.+Always+Building." alt="Typing SVG" />
+
+<br/>
+
+<a href="https://github.com/siamsheikh7">
+<img src="https://komarev.com/ghpvc/?username=siamsheikh7&label=PROFILE+VIEWS&color=A52D50&style=for-the-badge" alt="Profile Views"/>
+</a>
+
+<a href="https://github.com/siamsheikh7?tab=followers">
+<img src="https://img.shields.io/github/followers/siamsheikh7?label=Followers&style=for-the-badge&color=351525&labelColor=0D1117" alt="Followers"/>
+</a>
+
+<a href="https://github.com/siamsheikh7?tab=repositories">
+<img src="https://img.shields.io/badge/Repositories-Explore-A52D50?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/>
+</a>
+
+</div>
 
 ---
 
 ## 👨‍💻 ABOUT ME
 
-<table>
-<tr>
-<td width="60%" valign="center">
+<div align="center">
 
-### Hey, I'm Siam Sheikh!
+<img align="right" width="290" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" alt="Developer coding animation"/>
 
-I'm a passionate **Software Engineer & Full-Stack Web Developer** with 5+ years of experience creating modern, responsive, and scalable web applications.
+</div>
 
-I enjoy building beautiful user interfaces, powerful backend systems, and innovative digital products.
+Hi! I'm **Siam Sheikh**, a Software Engineer and Full-Stack Web Developer passionate about building modern, responsive, and scalable digital experiences.
 
-- 🚀 5+ Years of Development Experience
-- ⚛️ React.js & Next.js Development
-- 🟢 Node.js & Express.js Backend
-- 🍃 MongoDB & Database Architecture
-- 🎨 Modern UI/UX & Responsive Design
-- 🛒 WordPress & Shopify Development
-- 🧠 AI-Powered Application Development
-- 🌍 Always exploring new technologies
+- 🚀 5+ years of web development experience.
+- 💻 Experienced in frontend and backend development.
+- ⚛️ Passionate about React.js and Next.js.
+- 🌐 Building modern web applications and digital products.
+- 🧠 Always exploring new technologies and improving my skills.
+- 🎯 Focused on clean code, creative design, and user experience.
 
-**My philosophy:** Write clean code, build meaningful products, and never stop learning.
-
-</td>
-<td width="40%" align="center" valign="center">
-
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" alt="Developer Coding Animation"/>
-
-</td>
-</tr>
-</table>
+<br clear="right"/>
 
 ---
 
-## 🌌 MY TECHNOLOGY UNIVERSE
+## ⚡ TECH STACK & TECHNOLOGIES
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:A52D50,50:8B5CF6,100:06B6D4" width="100%" alt="Gradient Divider"/>
-</p>
+<div align="center">
 
-### ⚛️ Frontend Engineering
+### Frontend Development
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap&theme=dark" alt="Frontend Technology Icons"/>
-</p>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap&theme=dark" />
 
-### ⚙️ Backend Engineering
+### Backend Development
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,mysql,firebase,python,fastapi&theme=dark" alt="Backend Technology Icons"/>
-</p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,firebase&theme=dark" />
 
-### 🛠️ Development Tools
+### Tools & Platforms
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,npm,vercel,docker&theme=dark" alt="Development Tools"/>
-</p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,vercel,wordpress,photoshop&theme=dark" />
 
-### 💡 Core Skills
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Frontend-Development-A52D50?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Backend-Development-8B5CF6?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Database-Management-059669?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/UI%2FUX-Design-DB2777?style=for-the-badge"/>
-</p>
+</div>
 
 ---
 
-## 📊 GITHUB PERFORMANCE CENTER
+## 🧩 WHAT I BUILD
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=siamsheikh7&show_icons=true&hide_border=true&bg_color=0D1117&title_color=D49AAA&icon_color=A52D50&text_color=E5E7EB&rank_icon=github" width="49%" alt="GitHub Statistics"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=siamsheikh7&layout=compact&hide_border=true&bg_color=0D1117&title_color=D49AAA&text_color=E5E7EB" width="49%" alt="Most Used Languages"/>
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=siamsheikh7&hide_border=true&background=0D1117&ring=A52D50&fire=D49AAA&currStreakLabel=D49AAA&sideLabels=E5E7EB&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF" width="80%" alt="GitHub Contribution Streak"/>
-</p>
+| Area | Focus |
+|:---:|:---|
+| ⚛️ Frontend | React.js, Next.js, JavaScript, TypeScript |
+| 🎨 UI / UX | Responsive Design, Tailwind CSS, Bootstrap |
+| ⚙️ Backend | Node.js, Express.js, REST APIs |
+| 🗄️ Database | MongoDB, MySQL |
+| 🌍 CMS / E-commerce | WordPress, Shopify |
+| 🚀 Deployment | Vercel, GitHub |
 
----
-
-## 🐍 THE CONTRIBUTION SNAKE
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/siamsheikh7/siamsheikh7/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated GitHub Contribution Snake"/>
-</p>
-
-<p align="center">
-  <i>Every contribution is a step forward. Keep building! 🚀</i>
-</p>
-
----
-
-## 📈 CONTRIBUTION ACTIVITY
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=siamsheikh7&bg_color=0D1117&color=D49AAA&line=A52D50&point=FFFFFF&area_color=351525&area=true&hide_border=true&custom_title=Siam%20Sheikh%20Contribution%20Graph" width="100%" alt="Contribution Activity Graph"/>
-</p>
-
----
-
-## 🏆 GITHUB TROPHIES
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=siamsheikh7&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&column=4" width="100%" alt="GitHub Profile Trophies"/>
-</p>
+</div>
 
 ---
 
 ## 🚀 FEATURED PROJECTS
 
+<div align="center">
+
+<a href="https://github.com/siamsheikh7/siam-port">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=siamsheikh7&repo=siam-port&theme=dark&hide_border=true&bg_color=0D1117&title_color=D49AAA&icon_color=A52D50" alt="Siam Port"/>
+</a>
+
+<a href="https://github.com/siamsheikh7">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=siamsheikh7&repo=AI-NewsPortal&theme=dark&hide_border=true&bg_color=0D1117&title_color=D49AAA&icon_color=A52D50" alt="AI News Portal"/>
+</a>
+
+<a href="https://github.com/siamsheikh7">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=siamsheikh7&repo=AI-MarketPlace&theme=dark&hide_border=true&bg_color=0D1117&title_color=D49AAA&icon_color=A52D50" alt="AI Marketplace"/>
+</a>
+
+<a href="https://github.com/siamsheikh7">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=siamsheikh7&repo=AI-Agent&theme=dark&hide_border=true&bg_color=0D1117&title_color=D49AAA&icon_color=A52D50" alt="CKD AI Agent"/>
+</a>
+
+</div>
+
 <p align="center">
-  <a href="https://github.com/siamsheikh7?tab=repositories">
-    <img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-A52D50?style=for-the-badge&logo=github&logoColor=white" alt="Explore Projects"/>
-  </a>
+  <i>Explore my GitHub repositories to discover more projects.</i>
 </p>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🌐 Siam Port
-
-**Personal Developer Portfolio**
-
-A modern portfolio showcasing my professional experience, skills, and projects.
-
-`Next.js` `React` `Three.js`
-
-<a href="https://github.com/siamsheikh7?tab=repositories">Explore Repository →</a>
-
-</td>
-<td width="50%" valign="top">
-
-### 🧠 CKD AI Agent
-
-**AI-Powered Healthcare Project**
-
-An intelligent project focused on kidney disease prediction and AI-assisted information.
-
-`Python` `FastAPI` `Machine Learning`
-
-<a href="https://github.com/siamsheikh7?tab=repositories">Explore Repository →</a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📰 AI News Portal
-
-**AI-Powered News Platform**
-
-A modern bilingual news platform concept powered by AI.
-
-`Next.js` `TypeScript` `AI`
-
-<a href="https://github.com/siamsheikh7?tab=repositories">Explore Repository →</a>
-
-</td>
-<td width="50%" valign="top">
-
-### 🤖 AI Marketplace
-
-**AI Tools Marketplace**
-
-A platform concept for discovering and exploring AI-powered tools.
-
-`React` `Node.js` `MongoDB`
-
-<a href="https://github.com/siamsheikh7?tab=repositories">Explore Repository →</a>
-
-</td>
-</tr>
-</table>
 
 ---
 
-## 🎯 CURRENT FOCUS
+## 📊 GITHUB ANALYTICS
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=D49AAA&center=true&vCenter=true&width=750&lines=Building+Modern+Full-Stack+Applications;Exploring+Advanced+Next.js+Architectures;Developing+AI-Powered+Solutions;Creating+Premium+Digital+Experiences" alt="Current Focus Animation"/>
-</p>
+<div align="center">
 
-- ⚡ Advanced Full-Stack Development
-- 🎨 Creative Web Design & Animation
-- 🧩 Scalable Backend Architecture
-- 🧠 AI Integration & Intelligent Applications
-- 🚀 Building products that solve real problems
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=siamsheikh7&show_icons=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=D49AAA&icon_color=A52D50&text_color=F5F5F5&ring_color=A52D50" alt="GitHub Stats"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=siamsheikh7&layout=compact&hide_border=true&bg_color=0D1117&title_color=D49AAA&text_color=F5F5F5&langs_count=8" alt="Top Languages"/>
+
+<br/><br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=siamsheikh7&theme=dark&hide_border=true&background=0D1117&ring=A52D50&fire=D49AAA&currStreakLabel=D49AAA" alt="GitHub Streak"/>
+
+</div>
 
 ---
 
-## 🤝 LET'S CONNECT
+## 📈 CONTRIBUTION ACTIVITY
 
-<p align="center">
-  <a href="https://github.com/siamsheikh7">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="https://www.linkedin.com/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://www.upwork.com/">
-    <img src="https://img.shields.io/badge/Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork"/>
-  </a>
-</p>
+<div align="center">
 
-<p align="center">
-  <b>💬 Have an interesting project? Let's build something extraordinary together!</b>
-</p>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=siamsheikh7&bg_color=0D1117&color=D49AAA&line=A52D50&point=FFFFFF&area_color=351525&area=true&hide_border=true&custom_title=Siam%20Sheikh%20Contribution%20Graph" width="100%" alt="Contribution Activity Graph"/>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=0:090014,30:351044,65:A52D50,100:090014&section=footer&animation=twinkling" width="100%" alt="Animated Footer"/>
-</p>
+</div>
 
-<p align="center">
-  <b>Designed & Developed with ❤️ by Siam Sheikh</b>
-</p>
+---
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=3500&pause=1000&color=A52D50&center=true&vCenter=true&width=450&lines=Thanks+for+visiting+my+profile!;Keep+Coding.+Keep+Creating.+%F0%9F%9A%80" alt="Thank You Animation"/>
-</p>
+## 🐍 CONTRIBUTION SNAKE
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/siamsheikh7/siamsheikh7/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake"/>
+
+</div>
+
+---
+
+## 🏆 GITHUB TROPHIES
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=siamsheikh7&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&column=4" width="100%" alt="GitHub Profile Trophies"/>
+
+</div>
+
+---
+
+## 🤝 CONNECT WITH ME
+
+<div align="center">
+
+<a href="https://github.com/siamsheikh7">
+<img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+
+<a href="https://www.linkedin.com/">
+<img src="https://img.shields.io/badge/LinkedIn-A52D50?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+
+<a href="https://www.facebook.com/">
+<img src="https://img.shields.io/badge/Facebook-351525?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/>
+</a>
+
+<a href="mailto:YOUR_EMAIL">
+<img src="https://img.shields.io/badge/Email-D49AAA?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+
+<br/><br/>
+
+**💬 Open to collaboration, exciting projects, and new opportunities.**
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:351525,100:A52D50&height=120&section=footer&animation=fadeIn" width="100%" />
+
+### ✨ "Code. Create. Innovate. Repeat."
+
+<sub>Designed & Built with ❤️ by Siam Sheikh</sub>
+
+</div>
