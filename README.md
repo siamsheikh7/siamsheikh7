@@ -2,6 +2,8 @@
 
 <img width="100%" src="./hero.svg" alt="Full Stack Developer" />
 
+<img width="100%" src="./about.svg" alt="About Siam Sheikh: full stack developer working with React, Next.js, Node.js, Express and MongoDB" />
+
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=2200&pause=600&color=61DAFB&center=true&vCenter=true&width=700&lines=I+build+full+stack+web+apps;React+%2B+Next.js+on+the+frontend;Node.js+%2B+MongoDB+on+the+backend;Turning+ideas+into+products" />
 
 ## ⚡ Tech Universe
