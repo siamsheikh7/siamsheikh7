@@ -6,6 +6,14 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=2200&pause=600&color=61DAFB&center=true&vCenter=true&width=700&lines=I+build+full+stack+web+apps;React+%2B+Next.js+on+the+frontend;Node.js+%2B+MongoDB+on+the+backend;Turning+ideas+into+products" />
 
+## 🚀 Featured Projects
+
+<p>
+  <a href="https://YOUR_PROJECT_1_LINK"><img width="32%" src="./project-1.svg" alt="E-Commerce" /></a>
+  <a href="https://YOUR_PROJECT_2_LINK"><img width="32%" src="./project-2.svg" alt="Chat App" /></a>
+  <a href="https://YOUR_PROJECT_3_LINK"><img width="32%" src="./project-3.svg" alt="Dashboard" /></a>
+</p>
+
 ## ⚡ Tech Universe
 
 <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,mongodb,js,ts,tailwind,redux,git,github,vercel&perline=6" />
